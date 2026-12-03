@@ -18,4 +18,4 @@
    zeus preview
    ```
 
-5. In the Zepp app go to **Profile → Developer Mode → Scan**, scan the QR code, and the face installs on the watch.
+5. In the Zepp app go to **Device → General → Developer Mode → Scan**, scan the QR code, and the face installs on the watch.
