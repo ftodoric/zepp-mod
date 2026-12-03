@@ -1,9 +1,3 @@
-# zepp-mod
-
-Custom watch faces for Zepp OS (Amazfit) smartwatches.
-
-## Install
-
 1. Install the Zeus CLI and log in with your Zepp account.
 
    ```sh
