@@ -1,0 +1,4 @@
+dist/
+*.zab
+node_modules/
+.DS_Store

@@ -1,0 +1,59 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 21863,
+    "appName": "Physx",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "zepp",
+    "description": "Custom watch face for Amazfit Active Max"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "data:user.hd.heart_rate",
+    "data:user.hd.step"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "2.0.0",
+      "target": "2.0.0",
+      "minVersion": "2.0.0"
+    }
+  },
+  "targets": {
+    "480x480-amazfit-active-max": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "hightCost": 0
+        }
+      },
+      "platforms": [
+        {
+          "name": "GenevaWN",
+          "deviceSource": 10813697,
+          "chip": "ZPS"
+        },
+        {
+          "name": "GenevaW",
+          "deviceSource": 10813699,
+          "chip": "ZPS"
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Physx"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
