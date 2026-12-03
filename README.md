@@ -1,16 +1,21 @@
-1. Install the Zeus CLI and log in with your Zepp account.
+1. Install the Zeus CLI.
 
    ```sh
    npm i -g @zeppos/zeus-cli
+   ```
+
+2. Log in with your Zepp account.
+
+   ```sh
    zeus login
    ```
 
-2. Turn on developer mode in the Zepp phone app: **Profile → Settings → About**, tap the Zepp logo 7 times.
+3. Turn on developer mode in the Zepp phone app: **Profile → Settings → About**, tap the Zepp logo 7 times.
 
-3. Build a preview from the repo root. It prints a QR code.
+4. Build a preview from the repo root. It prints a QR code.
 
    ```sh
    zeus preview
    ```
 
-4. In the Zepp app go to **Profile → Developer Mode → Scan**, scan the QR code, and the face installs on the watch.
+5. In the Zepp app go to **Profile → Developer Mode → Scan**, scan the QR code, and the face installs on the watch.
